@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  background: #0e0e0e;
+  color: white;
+}
+
+.sidebar {
+  width: 260px;
+  background: #111;
+  padding: 20px;
+}
+
+.logo img {
+  width: 80px;
+}
+
+.logo h3 {
+  margin-top: 10px;
+}
+
+.logo p {
+  color: red;
+  font-size: 14px;
+}
+
+.sidebar h4 {
+  margin-top: 25px;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.sidebar li {
+  padding: 6px 0;
+  color: #ccc;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.topbar input {
+  flex: 1;
+  padding: 10px;
+  background: #222;
+  border: none;
+  color: white;
+}
+
+.btn {
+  background: red;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.banner {
+  background: #f0b23c;
+  color: black;
+  padding: 40px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.banner h1 {
+  font-size: 40px;
+}
+
+.menu-title {
+  margin-bottom: 15px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1a1a1a;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin-top: 10px;
+}
+
+.card p {
+  color: #aaa;
+}
+
+.order-btn {
+  margin: 30px auto;
+  display: block;
+  background: red;
+  border: none;
+  padding: 15px 25px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
